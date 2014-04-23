@@ -1,0 +1,3 @@
+Таблица [[базы данных|database]] содержится в одном [[файле|file_system file]] [[файловой системы|file_system]], и содержит [[поля|database field]] со стандартной [[длиной|database table file record_lenght]] [[записи|database table record]], что позволяет получить конкретную [[запись|database table record]] по ее номеру в [[файле|file_system file]].
+
+Нумерация записей начинается с 1, в записи с номером 0 хранятся значения по умолчанию для [[новых|table record new]] [[записей|table record]].
