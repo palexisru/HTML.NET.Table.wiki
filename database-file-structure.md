@@ -2,7 +2,7 @@
 
 [[Заголовок файла|database file header]]
 
-Описание [[структуры|database table structure]] 
+Описание [[структуры|database table header]] 
 
 Описание [[полей|database table fields]]
 
