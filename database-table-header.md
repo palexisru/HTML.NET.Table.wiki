@@ -2,4 +2,6 @@
 
 [[Начало записей в байтах от начала файла|table record start]]
 
+[[Количество байт на одну запись|table record length]]
+
 [[Количество записей в файле|table record count]]
