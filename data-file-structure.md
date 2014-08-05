@@ -2,7 +2,7 @@
 
 Заголовок файла
 
-Описание бинарной [[структуры|table structure]] 
+Описание бинарной [[структуры|database table structure]] 
 
 Описание [[полей|database table fields]]
 
