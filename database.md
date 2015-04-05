@@ -1,6 +1,6 @@
-База данных состоит из следующих основных элементов [[файловой системы|file system]] со [[стандартной структурой|data file structure]]:
+База данных состоит из следующих основных элементов [[файловой системы|file system]] со [[стандартной структурой|db scheme]]:
 
-[[таблица|database table]] [[Scheme_system|database Scheme_system]], содержащая [[имя|database name]] базы данных, имя [[родительской базы данных|database Scheme_system parent]], [[кодовая страница|database codepage default]] для [[таблиц|database table]] данных выбранной [[схемы|database scema]], последний использованный [[номер кортежа|database tuple last identifier ]] в базе данных;
+[[таблица|database table]] [[Scheme_system|db Scheme_system]], содержащая [[имя схемы|dbs name]] базы данных, имя [[родительской базы данных|dbsm parent]], [[кодовая страница|dbs codepage default]] для [[таблиц|dbs table]] данных выбранной [[схемы|db scheme]], последний использованный [[номер кортежа|dbsm primary]] в [[базе данных|database]];
 
 [[таблица|database table]] [[Scheme_list|database Scheme_list]], содержащая ссылки на другие базы данных;
 
