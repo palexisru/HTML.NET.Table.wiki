@@ -3,10 +3,10 @@
 Библиотека работы с базой данных создает возможность работы с [[базой данных|database]], но при этом способен создавать ограничения, которые проявляются в форме исключений программы.
 
 Основные классы:  
-[[pl2.table.schema|dl schema]] - схема базы данных  
-[[pl2.table.table|dl table]] - таблица базы данных  
-[[pl2.table.cursor|dl cursor]] - курсор для доступа к данным  
-[[pl2.table.file|dl file]] - доступ к [[таблицам|dbs table]], как [[файлам|dbt file]] [[операционной системы|file system]]  
+[[pl2.table.dl.db.schema|dl schema]] - схема базы данных  
+[[pl2.table.dl.db.table|dl table]] - таблица базы данных  
+[[pl2.table.dl.db.file|dl file]] - доступ к [[таблицам|dbs table]], как [[файлам|dbt file]] [[операционной системы|file system]]  
+[[pl2.table.dl.db.table.cursor|dl cursor]] - курсор для доступа к данным  
 
 
 
