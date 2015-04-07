@@ -18,3 +18,11 @@ Sorry, main documentation language for this project - Russian. But it won't prev
 * структура описания полей таблицы
 * записи таблицы
 * служебная информация файла формата HTML
+
+Сведения о заголовках wiki:  
+db - [[database]] - база данных  
+dl - [[database library]] - библиотека базы данных  
+dbf - [[database file]] - файл базы данных
+dbs - [[database scheme]] - схема базы данных  
+dbt - [[database table]] - таблица базы данных  
+dbu - [[database utilite]] - программа обслуживания базы данных  
